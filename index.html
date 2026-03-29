@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProDealClub — Compare Fashion Accessory Prices</title>
+
+  <!-- OG Meta Tags — S03 will populate -->
+  <!-- <meta property="og:title" content=""> -->
+  <!-- <meta property="og:description" content=""> -->
+  <!-- <meta property="og:image" content=""> -->
+  <!-- <meta property="og:url" content=""> -->
+  <!-- <meta property="og:type" content="website"> -->
+
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@300,400,500,700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="nav__logo">ProDealClub</a>
+      <ul class="nav__links">
+        <li><a href="#how-it-works">How it Works</a></li>
+        <li><a href="#comparison">Compare</a></li>
+        <li><a href="#signup" class="nav__cta">Early Access</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Fashion accessories, honestly priced</p>
+        <h1 class="hero__title">Compare prices across<br> multiple stores.<br> <span class="hero__title-accent">Keep more of your money.</span></h1>
+        <p class="hero__description">ProDealClub scans retailers like ASOS, Zalando, NET-A-PORTER, and more — so you see every price on the fashion accessories you want, all in one place. No guesswork, no overpaying.</p>
+        <a href="#comparison" class="hero__link">See how it works &darr;</a>
+      </div>
+      <div class="hero__aside" aria-hidden="true">
+        <div class="hero__price-tag">
+          <span class="hero__price-tag-label">Best price found</span>
+          <span class="hero__price-tag-value">£45<span class="hero__price-tag-decimal">.00</span></span>
+          <span class="hero__price-tag-saving">Save up to £20</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="how-it-works__inner">
+      <div class="how-it-works__header">
+        <p class="section-eyebrow">Three steps. That's it.</p>
+        <h2 class="section-title">How ProDealClub works</h2>
+      </div>
+      <ol class="how-it-works__steps">
+        <li class="how-it-works__step">
+          <span class="step__number">01</span>
+          <h3 class="step__title">Browse</h3>
+          <p class="step__desc">Search for the fashion accessory you're after — belts, bags, sunglasses, watches, jewellery. We pull listings from dozens of UK retailers in real time.</p>
+        </li>
+        <li class="how-it-works__step how-it-works__step--offset">
+          <span class="step__number">02</span>
+          <h3 class="step__title">Compare prices</h3>
+          <p class="step__desc">See every price for the same item, side by side. Our matching engine groups identical products from multiple retailers so you can spot the difference instantly.</p>
+        </li>
+        <li class="how-it-works__step">
+          <span class="step__number">03</span>
+          <h3 class="step__title">Save</h3>
+          <p class="step__desc">Click through to the retailer with the best price. You buy direct from the store — we just show you where to find the best deal.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCT COMPARISON ========== -->
+  <section id="comparison" class="comparison">
+    <div class="comparison__inner">
+      <div class="comparison__header">
+        <p class="section-eyebrow section-eyebrow--light">The comparison engine</p>
+        <h2 class="section-title section-title--light">Real products. Real prices.<br> Multiple stores.</h2>
+        <p class="comparison__subtitle">Every fashion accessory listed below is available right now from multiple retailers — at very different prices. Here's what that looks like.</p>
+      </div>
+
+      <div class="comparison__grid">
+
+        <!-- Product 1: Classic Leather Belt -->
+        <article class="product-card product-card--featured">
+          <div class="product-card__image-wrap">
+            <img src="https://picsum.photos/seed/belt/400/400" alt="Classic Leather Belt" class="product-card__image" width="400" height="400" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Classic Leather Belt</h3>
+            <p class="product-card__category">Belts &amp; Accessories</p>
+            <ul class="product-card__prices">
+              <li class="product-card__price product-card__price--best">
+                <span class="product-card__retailer">ASOS</span>
+                <span class="product-card__amount">£45.00</span>
+                <span class="product-card__badge">Best price</span>
+              </li>
+              <li class="product-card__price">
+                <span class="product-card__retailer">Zalando</span>
+                <span class="product-card__amount">£52.00</span>
+              </li>
+              <li class="product-card__price">
+                <span class="product-card__retailer">NET-A-PORTER</span>
+                <span class="product-card__amount">£65.00</span>
+              </li>
+            </ul>
+            <p class="product-card__saving">You save up to <strong>£20.00</strong> by comparing</p>
+          </div>
+        </article>
+
+        <!-- Product 2: Aviator Sunglasses -->
+        <article class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="https://picsum.photos/seed/sunglasses/400/400" alt="Aviator Sunglasses" class="product-card__image" width="400" height="400" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Aviator Sunglasses</h3>
+            <p class="product-card__category">Eyewear</p>
+            <ul class="product-card__prices">
+              <li class="product-card__price product-card__price--best">
+                <span class="product-card__retailer">ASOS</span>
+                <span class="product-card__amount">£89.00</span>
+                <span class="product-card__badge">Best price</span>
+              </li>
+              <li class="product-card__price">
+                <span class="product-card__retailer">John Lewis</span>
+                <span class="product-card__amount">£95.00</span>
+              </li>
+              <li class="product-card__price">
+                <span class="product-card__retailer">Selfridges</span>
+                <span class="product-card__amount">£110.00</span>
+              </li>
+            </ul>
+            <p class="product-card__saving">You save up to <strong>£21.00</strong> by comparing</p>
+          </div>
+        </article>
+
+        <!-- Product 3: Crossbody Leather Bag -->
+        <article class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="https://picsum.photos/seed/bag/400/400" alt="Crossbody Leather Bag" class="product-card__image" width="400" height="400" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Crossbody Leather Bag</h3>
+            <p class="product-card__category">Bags</p>
+            <ul class="product-card__prices">
+              <li class="product-card__price product-card__price--best">
+                <span class="product-card__retailer">Zalando</span>
+                <span class="product-card__amount">£120.00</span>
+                <span class="product-card__badge">Best price</span>
+              </li>
+              <li class="product-card__price">
+                <span class="product-card__retailer">ASOS</span>
+                <span class="product-card__amount">£135.00</span>
+              </li>
+              <li class="product-card__price">
+                <span class="product-card__retailer">Harvey Nichols</span>
+                <span class="product-card__amount">£165.00</span>
+              </li>
+            </ul>
+            <p class="product-card__saving">You save up to <strong>£45.00</strong> by comparing</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section id="features" class="features">
+    <div class="features__inner">
+      <div class="features__header">
+        <p class="section-eyebrow">Why ProDealClub</p>
+        <h2 class="section-title">Built for people who care about what they buy — and what they pay.</h2>
+      </div>
+      <div class="features__list">
+        <div class="feature">
+          <span class="feature__number">01</span>
+          <h3 class="feature__title">Intelligent product matching</h3>
+          <p class="feature__desc">Our matching engine identifies the same fashion accessory across different retailers — even when product names, images, and descriptions vary. You compare like for like, always.</p>
+        </div>
+        <div class="feature feature--offset">
+          <span class="feature__number">02</span>
+          <h3 class="feature__title">Prices from multiple retailers</h3>
+          <p class="feature__desc">We aggregate pricing data from dozens of UK fashion retailers. ASOS, Zalando, NET-A-PORTER, John Lewis, Selfridges, Harvey Nichols — all in one view, updated regularly.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__number">03</span>
+          <h3 class="feature__title">Price tracking over time</h3>
+          <p class="feature__desc">Spot trends and time your purchase. We track pricing history so you know whether today's price is genuinely good — or just the same number with a crossed-out tag beside it.</p>
+        </div>
+        <div class="feature feature--offset">
+          <span class="feature__number">04</span>
+          <h3 class="feature__title">Curated collections</h3>
+          <p class="feature__desc">Editorially selected groups of fashion accessories — by category, by occasion, by price range. Browsing that feels intentional, not algorithmic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SIGNUP ========== -->
+  <section id="signup" class="signup">
+    <div class="signup__inner">
+      <div class="signup__content">
+        <h2 class="signup__title">Be the first to compare</h2>
+        <p class="signup__desc">ProDealClub is launching soon. Drop your email and we'll let you know the moment you can start comparing prices on fashion accessories across UK retailers.</p>
+        <form class="signup__form">
+          <div class="signup__form-group">
+            <input type="email" class="signup__input" placeholder="Your email address" required aria-label="Email address">
+            <button type="submit" class="signup__button">Get early access</button>
+          </div>
+          <p class="signup__note">No spam. Just a heads-up when we go live.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="site-footer__logo">ProDealClub</span>
+        <p class="site-footer__copy">&copy; 2026 ProDealClub. All rights reserved.</p>
+      </div>
+      <nav class="site-footer__nav">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

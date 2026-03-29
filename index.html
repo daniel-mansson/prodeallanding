@@ -209,11 +209,13 @@
       <div class="signup__content">
         <h2 class="signup__title">Be the first to compare</h2>
         <p class="signup__desc">ProDealClub is launching soon. Drop your email and we'll let you know the moment you can start comparing prices on fashion accessories across UK retailers.</p>
-        <form class="signup__form">
+        <!-- Replace xyzplaceholder with your real Formspree form ID -->
+        <form class="signup__form" action="https://formspree.io/f/xyzplaceholder" method="POST">
           <div class="signup__form-group">
-            <input type="email" class="signup__input" placeholder="Your email address" required aria-label="Email address">
+            <input type="email" name="email" class="signup__input" placeholder="Your email address" required aria-label="Email address">
             <button type="submit" class="signup__button">Get early access</button>
           </div>
+          <p class="signup__message" role="status" aria-live="polite"></p>
           <p class="signup__note">No spam. Just a heads-up when we go live.</p>
         </form>
       </div>
@@ -234,5 +236,6 @@
     </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

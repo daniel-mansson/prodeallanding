@@ -684,6 +684,34 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: var(--space-sm);
 }
 
+.signup__message {
+  display: none;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  margin-top: var(--space-sm);
+  text-align: center;
+}
+
+.signup__message--success {
+  display: block;
+  color: var(--accent);
+}
+
+.signup__message--error {
+  display: block;
+  color: #D4644A;
+}
+
+.signup__button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.signup__button:disabled:hover {
+  background: var(--accent);
+  transform: none;
+}
+
 
 /* ============================================================
    FOOTER

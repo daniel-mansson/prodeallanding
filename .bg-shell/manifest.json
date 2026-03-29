@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "5e29ff1c",
+    "label": "serve",
+    "command": "npx -y serve -l 3847 .",
+    "cwd": "C:\\Work\\omnilanding",
+    "ownerSessionFile": "C:\\Users\\Daniel\\.gsd\\sessions\\--C--Work-omnilanding--\\2026-03-29T18-49-21-006Z_798200d6-27a9-4ecb-ae42-c2025f36fc76.jsonl",
+    "persistAcrossSessions": false,
+    "startedAt": 1774810211932,
+    "processType": "server",
+    "group": null,
+    "readyPattern": null,
+    "readyPort": 3847,
+    "pid": 22492
+  }
+]

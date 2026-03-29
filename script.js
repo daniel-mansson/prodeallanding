@@ -2,27 +2,25 @@
   'use strict';
 
   document.addEventListener('DOMContentLoaded', function () {
-    var form = document.querySelector('.signup__form');
+    var form = document.querySelector('.hero__form');
     if (!form) return;
 
-    var button = form.querySelector('.signup__button');
-    var formGroup = form.querySelector('.signup__form-group');
-    var message = form.querySelector('.signup__message');
+    var button = form.querySelector('.hero__button');
+    var formGroup = form.querySelector('.hero__form-group');
+    var message = form.querySelector('.hero__message');
     var originalButtonText = button.textContent;
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
-      var email = form.querySelector('.signup__input').value;
+      var email = form.querySelector('.hero__input').value;
       var action = form.getAttribute('action');
 
-      // Disable button to prevent double-submit
       button.disabled = true;
-      button.textContent = 'Sending...';
+      button.textContent = 'Sending\u2026';
 
-      // Clear any previous message state
       message.textContent = '';
-      message.className = 'signup__message';
+      message.className = 'hero__message';
       message.style.display = 'none';
 
       fetch(action, {
@@ -36,8 +34,9 @@
         .then(function (response) {
           if (response.ok) {
             formGroup.style.display = 'none';
+            form.querySelector('.hero__form-note').style.display = 'none';
             message.textContent = "You\u2019re on the list. We\u2019ll be in touch.";
-            message.classList.add('signup__message--success');
+            message.classList.add('hero__message--success');
             message.style.display = 'block';
           } else {
             showError();
@@ -50,7 +49,7 @@
 
       function showError() {
         message.textContent = 'Something went wrong. Please try again.';
-        message.classList.add('signup__message--error');
+        message.classList.add('hero__message--error');
         message.style.display = 'block';
         button.disabled = false;
         button.textContent = originalButtonText;

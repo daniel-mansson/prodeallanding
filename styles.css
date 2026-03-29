@@ -862,7 +862,8 @@ h1, h2, h3, h4, h5, h6 {
 /* ============================================================
    375px fine-tuning — ensure nothing overflows on small mobile
    ============================================================ */
-@media (max-width: 375px) {
+/* Targets 375px and all small-mobile viewports up to 480px */
+@media (max-width: 480px) {
   :root {
     --gutter: 1rem;
   }
@@ -872,11 +873,17 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .nav__links {
-    gap: var(--space-md);
+    gap: var(--space-sm);
   }
 
   .nav__links a {
     font-size: 0.8125rem;
+  }
+
+  .nav__cta {
+    padding: 0.4rem 0.875rem;
+    font-size: 0.8125rem !important;
+    white-space: nowrap;
   }
 
   .product-card__price {
